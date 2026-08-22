@@ -1,7 +1,6 @@
 ---
-description: Remove AI fingerprints from text using 4 parallel critics
-globs:
-  - "**/*.md"
+name: deaify-text
+description: Remove AI fingerprints from text using 4 parallel critics. Use when text sounds robotic or generic.
 ---
 
 # De-AI-fy Text

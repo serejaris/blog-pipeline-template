@@ -1,8 +1,6 @@
 ---
-description: 5-phase blog post pipeline - research, write, deaify, publish
-globs:
-  - "**/*.md"
-  - "content/**/*"
+name: blog-post
+description: 5-phase blog post pipeline - research, write, deaify, publish. Use when writing blog posts or articles.
 ---
 
 # Blog Post Pipeline
@@ -13,10 +11,10 @@ globs:
 
 | Что | Где |
 |-----|-----|
-| **Стиль** | `rules/writing-guide.md` |
-| **Термины AI** | `rules/ai-terms-ru.md` |
-| **Деаификация** | `rules/deaify-text.md` |
-| **Публикация** | `rules/publish/publish.md` |
+| **Стиль** | `references/writing-guide.md` |
+| **Термины AI** | `references/ai-terms-ru.md` |
+| **Деаификация** | `.agents/skills/deaify-text/SKILL.md` |
+| **Публикация** | `.agents/skills/publish/SKILL.md` |
 | **Конфиг** | `config/config.yaml` |
 
 ## Workflow
@@ -109,7 +107,7 @@ Research: {результат Phase 2}
 - Инлайн-ссылки в тексте (НЕ секция "Источники" в конце)
 - Frontmatter: title, date, description, tags
 
-Прочитай rules/writing-guide.md и rules/ai-terms-ru.md для стиля.
+Прочитай references/writing-guide.md и references/ai-terms-ru.md для стиля.
 ```
 
 **Validation:** word count ≥ 600, содержит ASCII диаграмму.
@@ -120,7 +118,7 @@ Research: {результат Phase 2}
 
 После получения черновика — **обязательно** прогони через деаификацию.
 
-Прочитай `rules/deaify-text.md` и выполни:
+Прочитай `.agents/skills/deaify-text/SKILL.md` и выполни:
 - Запусти 4 параллельных критика
 - Проверь факты через web search
 - Перепиши с учётом замечаний
@@ -131,7 +129,7 @@ Research: {результат Phase 2}
 
 ## Phase 5: Publish
 
-Прочитай `rules/publish/publish.md` — он определит adapter из `config/config.yaml`:
+Прочитай `.agents/skills/publish/SKILL.md` — он определит adapter из `config/config.yaml`:
 
 - `telegram` — добавит в очередь Telegram канала
 - `file-only` — сохранит в папку output/
@@ -208,5 +206,5 @@ Intro — хук + problem statement (≤30 слов).
 - [ ] **Phase 1:** Вопросы — угол, контекст, аудитория, takeaway
 - [ ] **Phase 2:** Research — web search, 3+ источников
 - [ ] **Phase 3:** Черновик — 600+ слов, ASCII диаграмма
-- [ ] **Phase 4:** Deaify — `rules/deaify-text.md`
-- [ ] **Phase 5:** Publish — `rules/publish/publish.md`
+- [ ] **Phase 4:** Deaify — `.agents/skills/deaify-text/SKILL.md`
+- [ ] **Phase 5:** Publish — `.agents/skills/publish/SKILL.md`

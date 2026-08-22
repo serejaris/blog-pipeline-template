@@ -1,5 +1,6 @@
 ---
-description: Publish router - reads config and routes to adapter
+name: publish
+description: Publish router - reads config and routes to adapter. Use after completing a blog post.
 ---
 
 # Publish Router
@@ -38,9 +39,9 @@ output:
 
 | Adapter | File |
 |---------|------|
-| telegram | `rules/publish/adapters/telegram.md` |
-| file-only | `rules/publish/adapters/file-only.md` |
-| custom | `rules/publish/adapters/custom.md` |
+| telegram | `adapters/telegram.md` |
+| file-only | `adapters/file-only.md` |
+| custom | `adapters/custom.md` |
 
 ## Step 3: Execute Adapter
 

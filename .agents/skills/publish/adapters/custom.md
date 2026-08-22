@@ -4,7 +4,7 @@
 
 ## Структура
 
-Создай файл `rules/publish/adapters/{your-adapter}.md`:
+Создай файл `.agents/skills/publish/adapters/{your-adapter}.md`:
 
 ```markdown
 # {Adapter Name}
